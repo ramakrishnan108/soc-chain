@@ -1,0 +1,84 @@
+{
+ "rows": [
+  [
+   "2 Electrode kinetics",
+   "BV with one constant i0 vs elementary",
+   74.38704336687974,
+   139.27429829602445,
+   178.4205187040725
+  ],
+  [
+   "1 Atomistic energetics",
+   "\u00b10.20 eV on adsorbed H",
+   24.003223783626854,
+   51.36186709691376,
+   67.94943165475028
+  ],
+  [
+   "4 Cell scale",
+   "well-mixed channel vs along-channel model",
+   45.74124444755012,
+   43.36431200468249,
+   42.61436378262773
+  ],
+  [
+   "3 Pore scale",
+   "Bruggeman tortuosity vs pore-scale solver",
+   5.5633183895393845,
+   12.973970082672981,
+   21.455033975763314
+  ],
+  [
+   "4 Cell scale",
+   "Fick law vs dusty-gas model",
+   2.162958232096668,
+   4.058493753718473,
+   7.573001929323753
+  ],
+  [
+   "2 Electrode kinetics",
+   "Marcus\u2013Hush\u2013Chidsey (\u03bb = 1 eV) vs BV",
+   0.05894248489399234,
+   0.8879405838528032,
+   3.1343438888122854
+  ],
+  [
+   "2 Electrode kinetics",
+   "BV with gas dependence (fitted on set A) vs elementary",
+   0.4103843833381804,
+   1.0724307401495103,
+   2.174805851393069
+  ],
+  [
+   "5 Reduced model",
+   "neural surrogate vs full model (RMSE)",
+   1.2194786855743722,
+   1.2194786855743722,
+   1.2194786855743722
+  ]
+ ],
+ "notrun": [
+  [
+   "4 Cell scale",
+   "1-D model vs 3-D CFD (OpenFOAM)"
+  ],
+  [
+   "1 Atomistic energetics",
+   "ML potential vs DFT for O and CO"
+  ],
+  [
+   "6 Controller",
+   "embedded board, real stack"
+  ]
+ ],
+ "currents_A_cm2": [
+  0.2,
+  0.5,
+  0.8
+ ],
+ "run": {
+  "finished": "2026-11-26T15:46:23",
+  "python": "3.13.18",
+  "numpy": "2.5.3"
+ }
+}

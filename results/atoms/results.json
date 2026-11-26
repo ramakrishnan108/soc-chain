@@ -1,0 +1,28 @@
+{
+ "E_ads": {
+  "EMT": {
+   "H": -0.5441115892402171,
+   "O": -0.4232589842479815,
+   "CO": -0.6052349101171415
+  },
+  "MACE-MP-0": {
+   "H": -0.5920020012571112,
+   "O": 2.276854402967963,
+   "CO": -0.5107997139879927
+  }
+ },
+ "reference": {},
+ "reference_source": {},
+ "best_model": "MACE-MP-0",
+ "dE_H_eV": 0.2,
+ "dE_H_source": "assumed: typical error of computed adsorption energies (arXiv:1801.10560)",
+ "notes": [
+  "MACE-MP-0 values for O and CO on Ni are not reliable (O comes out unbound). Likely cause: its training data (Materials Project) use GGA+U for nickel-oxygen compounds, so Ni-O energies do not match metallic Ni. The H value is not affected. For O and CO use a potential trained on surface data (for example the OC20 family)."
+ ],
+ "seconds": 48.72164487838745,
+ "run": {
+  "finished": "2026-11-26T15:41:48",
+  "python": "3.13.18",
+  "numpy": "2.5.3"
+ }
+}
